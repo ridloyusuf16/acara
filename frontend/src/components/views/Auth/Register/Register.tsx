@@ -43,25 +43,25 @@ const Register = () => {
                         )}
                         <form className={cn("flex w-80 flex-col", Object.keys(errors).length > 0 ? "gap-4" : "gap-2")} onSubmit={handleSubmit(handleRegister)}>
                             <Controller name="fullName" control={control} render={({field}) => (
-                                <TextField {...field}  fullWidth isInvalid={errors.fullName != undefined} type="text" aria-label="Fullname">
+                                <TextField {...field}  fullWidth isInvalid={errors.fullName != undefined} type="text" aria-label="Fullname" className="mb-2">
                                     <Input placeholder="Fullname"/>
                                     <FieldError>{errors.fullName?.message}</FieldError>
                                 </TextField>
                             )}/>
                             <Controller name="username" control={control} render={({field}) => (
-                                <TextField {...field}  fullWidth isInvalid={errors.username != undefined} type="text" aria-label="Username">
+                                <TextField {...field}  fullWidth isInvalid={errors.username != undefined} type="text" aria-label="Username" className="mb-2">
                                     <Input placeholder="Username"/>
                                     <FieldError>{errors.username?.message}</FieldError>
                                 </TextField>
                             )}/>
                             <Controller name="email" control={control} render={({field}) => (
-                                <TextField {...field}  fullWidth isInvalid={errors.email != undefined} type="text" aria-label="Email address">
+                                <TextField {...field}  fullWidth isInvalid={errors.email != undefined} type="text" aria-label="Email address" className="mb-2">
                                     <Input placeholder="Email"/>
                                     <FieldError>{errors.email?.message}</FieldError>
                                 </TextField>
                             )}/>
                             <Controller name="password" control={control} render={({field}) => (
-                                <TextField {...field}  fullWidth isInvalid={errors.password != undefined} type="text" aria-label="Password">
+                                <TextField {...field}  fullWidth isInvalid={errors.password != undefined} type="text" aria-label="Password" className="mb-2">
                                     <InputGroup>
                                         <InputGroup.Input
                                         {...field}
@@ -86,7 +86,7 @@ const Register = () => {
                                 </TextField>
                             )}/>
                             <Controller name="confirmPassword" control={control} render={({field}) => (
-                                <TextField {...field}  fullWidth isInvalid={errors.confirmPassword != undefined} type="text" aria-label="Password confirmation">
+                                <TextField {...field}  fullWidth isInvalid={errors.confirmPassword != undefined} type="text" aria-label="Password confirmation" className="mb-2">
                                     <InputGroup>
                                         <InputGroup.Input
                                         {...field}

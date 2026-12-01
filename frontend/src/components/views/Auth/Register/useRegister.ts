@@ -52,8 +52,7 @@ const useRegister = () => {
     })
 
     const handleRegister = (data: IRegister) => {
-        console.log(data)
-        mutateRegister(data)
+        mutateRegister(data);
     }
 
     return {
