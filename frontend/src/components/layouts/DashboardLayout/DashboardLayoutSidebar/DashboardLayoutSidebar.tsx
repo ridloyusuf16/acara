@@ -45,7 +45,7 @@ const DashboardLayoutSidebar = (props: PropTypes) => {
                             (item) => (
                                 <ListBoxItem key={item.key} 
                                     className={cn("my-1 h-12 text-2xl", {
-                                    "bg-danger text-white": item.href === router.pathname
+                                    "bg-danger text-white": router.pathname.startsWith(item.href)
                                      })}
                                      href={item.href}
                                      textValue={item.label}
